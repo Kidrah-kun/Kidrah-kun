@@ -1,5 +1,13 @@
-# 💫 About Me:
- I’m currently working on immersive web experiences, AI-powered applications, and scalable MERN stack projects<br><br>I’m looking to collaborate on creative frontend projects, full-stack apps, and innovative startup ideas<br><br>I’m looking for help with advanced backend architecture, DevOps, and production-level scaling<br><br>I’m currently learning system design, cloud deployment, TypeScript, and AI integrations<br><br>Ask me about React, Node.js, MongoDB, TypeScript and building interesting interfaces<br><br>Fun fact: I treat frontend animations like boss fights until they feel perfect<br>
+# 💫 About Me
+
+Full-Stack Developer specializing in MERN stack development and AI-powered applications.
+
+- React, Node.js, Express.js, MongoDB, MySQL
+- LLM Integrations, AI Applications, Real-Time Systems
+- Currently learning System Design and Gen AI.
+- Passionate about building scalable, production-ready software
+
+> Turning ideas into impactful products.
 
 
 ## 🌐 Socials:
