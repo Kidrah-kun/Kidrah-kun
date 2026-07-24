@@ -1,4 +1,4 @@
-# 💫 About Me
+# About Me
 
 Full-Stack Developer specializing in MERN stack development and AI-powered applications.
 
