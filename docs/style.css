@@ -28,7 +28,7 @@ svg{width:32px;fill:none;stroke:#ffbc95;stroke-width:2}
 .grid a:nth-child(3n) svg{stroke:#ceabff}
 h3{font-size:clamp(23px,2vw,32px);letter-spacing:-.035em;margin:.45em 0 .3em}
 
-.links{display:flex;gap:1.4em;font-size:15px;font-weight:bold;margin-top:1em;color:#ffceb5}
+.links{display:flex;flex-wrap:wrap;gap:1.4em;font-size:15px;font-weight:bold;margin-top:1em;color:#ffceb5}
 .grid p{color:#dfdef5;margin-bottom:1.2em;max-width:48ch}
 small{color:#b4b7e4;margin-top:auto}
 footer{padding:36px 0 55px;border-top:1px solid #ffffff36;flex-wrap:wrap}
