@@ -1,22 +1,20 @@
-# About Me
+# Hardik Hathwal
 
-Full-Stack Developer specializing in MERN stack development and AI-powered applications.
+I’m a computer science and AI student building web and mobile apps with TypeScript, React, Node.js and Python. **Open to software engineering internships and early-career roles.**
 
-- React, Node.js, Express.js, MongoDB, MySQL
-- LLM Integrations, AI Applications, Real-Time Systems
-- Currently learning System Design and Gen AI.
-- Passionate about building scalable, production-ready software
+[Portfolio](https://www.hardikhathwal.dev/) · [LinkedIn](https://www.linkedin.com/in/hardik-hathwal/) · [Email](mailto:hardikhathwal.work@gmail.com)
 
-> Turning ideas into impactful products.
+## Selected work
 
+| Project | What to look for |
+| --- | --- |
+| [Shortlist](https://github.com/Kidrah-kun/Shortlist) | A Node.js job tracker that parses résumés locally, searches listings and separates outreach drafts from sending. |
+| [LifeOS](https://github.com/Kidrah-kun/LifeOS) | A React Native planner that combines local task storage, focus sessions and permission-based Android Health Connect access. |
+| [Windows portfolio](https://github.com/Kidrah-kun/Windows_Portfolio) | A React and TypeScript desktop interface with draggable windows, a terminal and a separate mobile layout. |
+| [AIDEN](https://github.com/Kidrah-kun/AIDEN-Website) | An internship project for an AI and data science community, with MDX learning materials and an Express and MongoDB API. |
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hardik-hathwal/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hardikhathwal.work@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-Website-Green)](https://www.hardikhathwal.dev/)
+## Beyond application development
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-# 📊 GitHub Stats:
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Kidrah-kun&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
----
+- **Computer architecture.** I led the [Verilog memory hierarchy project](https://github.com/Kidrah-kun/MCA_Project) and built the L1 instruction cache and interactive dashboard. The two simulation suites cover 41 checks.
+- **Networking.** I handled primary DNS and client verification for a [four-machine HTTPS lab](https://github.com/Kidrah-kun/CN-PROJECT-KUCH_NAHI) with load balancing and failover.
+- **Machine learning.** My [phishing classification study](https://github.com/Kidrah-kun/phishing-detector) investigates whether near-perfect results reflect page characteristics or how the dataset was collected.
