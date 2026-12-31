@@ -14,7 +14,7 @@ a:focus-visible{outline:3px solid currentColor;outline-offset:5px}
 .status:before{content:'';background:#13765a;width:9px;height:9px;box-shadow:0 0 0 4px #13765a20;border-radius:50%}
 h1,h2,h3,p{margin:0}
 h1{font-size:5.9vw;line-height:1.09;letter-spacing:-.065em;margin:.18em 0}
-h1+p{max-width:22em;line-height:1.4}
+h1+p{max-width:25em;line-height:1.4}
 .actions{margin-top:1.6vw;font-size:max(15px,.75em)}
 .actions a:first-child{padding:.84em 1.35em;background:#20224d;color:white;border-radius:9px}
 .actions a:first-child:hover{background:#433986;text-decoration:none}
@@ -22,13 +22,13 @@ h1+p{max-width:22em;line-height:1.4}
 main{padding:3vw 0 5vw}
 h2{font-size:clamp(32px,3vw,48px);letter-spacing:-.05em}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:0 6%;margin-top:1.3em}
-.grid a{border-top:1px solid #ffffff36;padding:2em 0;display:flex;flex-direction:column;text-decoration:none}
+.grid article{border-top:1px solid #ffffff36;padding:2em 0;display:flex;flex-direction:column;text-decoration:none}
 svg{width:32px;fill:none;stroke:#ffbc95;stroke-width:2}
 .grid a:nth-child(3n+2) svg{stroke:#99e4ee}
 .grid a:nth-child(3n) svg{stroke:#ceabff}
 h3{font-size:clamp(23px,2vw,32px);letter-spacing:-.035em;margin:.45em 0 .3em}
-h3:after{content:'↗';float:right;font-weight:400;color:#c1baff}
-.grid a:hover h3{color:#ffceb5}
+
+.links{display:flex;gap:1.4em;font-size:15px;font-weight:bold;margin-top:1em;color:#ffceb5}
 .grid p{color:#dfdef5;margin-bottom:1.2em;max-width:48ch}
 small{color:#b4b7e4;margin-top:auto}
 footer{padding:36px 0 55px;border-top:1px solid #ffffff36;flex-wrap:wrap}
@@ -58,4 +58,9 @@ nav{gap:1em;font-size:13px}
 .logo{font-size:26px}
 .intro{font-size:17px}
 .status{font-size:12px}
+}
+@media(max-width:390px){
+.actions{font-size:13px;gap:1em;white-space:nowrap}
+.actions a:first-child{padding:.85em 1em}
+.intro{font-size:15px}
 }
