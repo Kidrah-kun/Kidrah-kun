@@ -11,12 +11,12 @@ I’m Hardik, a B.Tech AI student at Newton School of Technology, Rishihood Univ
 
 | Project | What I built |
 | --- | --- |
-| [Agent Reliability Lab](https://github.com/Kidrah-kun/agent-reliability-lab) | A Python SDK and dashboard covering 520 synthetic trials. In 80 e-commerce trials, neither model called a tool, even though 20 trials passed. [See why the distinction matters](https://github.com/Kidrah-kun/agent-reliability-lab/tree/main/agent-testing/reports/domains) |
+| [Agent Reliability Lab](https://github.com/Kidrah-kun/agent-reliability-lab) · [Interactive report](https://agent-reliability-lab-three.vercel.app/) | A Python SDK and dashboard covering 520 synthetic trials. In 80 e-commerce trials, neither model called a tool, even though 20 trials passed. [See why the distinction matters](https://github.com/Kidrah-kun/agent-reliability-lab/tree/main/agent-testing/reports/domains) |
 | [Ani-Interview](https://github.com/Kidrah-kun/Ani-Interview) | An interview practice app where Groq handles questions and feedback while Express and MongoDB track progress. [Review the session routes](https://github.com/Kidrah-kun/Ani-Interview/blob/main/server/src/api/dungeon/dungeon.routes.js) |
 | [Kidrah](https://github.com/Kidrah-kun/kidrah) | A macOS voice companion with on-device speech recognition, browser assistance and a record of the actions it took. |
 | [Malware classification](https://github.com/Kidrah-kun/malware-detection-ml-) | A comparison of LightGBM, random forest and a neural network on EMBER, with SHAP explanations for predictions. |
 | [AIDEN](https://github.com/Kidrah-kun/AIDEN-Website) · [Live site](https://aiden-website-nu.vercel.app/) | During my internship I worked on technical articles rendered with React and MDX and a community API built with Express and MongoDB. |
-| [Shortlist](https://github.com/Kidrah-kun/Shortlist) | A Node.js workspace that parses résumés locally and lets users opt into AI-assisted job matching. |
+| [Shortlist](https://github.com/Kidrah-kun/Shortlist) · [Live demo](https://shortlist-three-pi.vercel.app/) | Search a company board, compare skills and save an application in the browser. The local Node.js server adds optional AI matching. |
 
 <details>
 <summary>More machine learning and systems projects</summary>
