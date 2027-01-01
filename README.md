@@ -1,6 +1,6 @@
 [![Hardik Hathwal — Full-stack development and applied AI](./banner.svg)](https://kidrah-kun.github.io/Kidrah-kun/)
 
-**[Explore my projects](https://kidrah-kun.github.io/Kidrah-kun/)** · **[Résumé (PDF)](https://www.hardikhathwal.dev/Hardik-Hathwal.pdf)** · [Portfolio](https://www.hardikhathwal.dev/) · [LinkedIn](https://www.linkedin.com/in/hardik-hathwal/) · [Email](mailto:hardikhathwal.work@gmail.com)
+**[Explore my projects](https://kidrah-kun.github.io/Kidrah-kun/)** · **[Résumé (PDF)](https://www.hardikhathwal.dev/Hardik-Hathwal.pdf)** · [Recruiter view](https://www.hardikhathwal.dev/recruiter.html) · [Portfolio](https://www.hardikhathwal.dev/) · [LinkedIn](https://www.linkedin.com/in/hardik-hathwal/) · [Email](mailto:hardikhathwal.work@gmail.com)
 
 I’m Hardik, a B.Tech AI student at Newton School of Technology, Rishihood University (class of 2028). I’m looking for **full-stack engineering and applied AI internships and early-career roles**.
 
